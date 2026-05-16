@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gapify</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh;
+      font-family: system-ui, "Segoe UI", Tahoma, sans-serif;
+      background: linear-gradient(145deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+      color: #e2e8f0;
+      display: flex; align-items: center; justify-content: center;
+      padding: 1.5rem;
+    }
+    main {
+      max-width: 36rem; text-align: center;
+      padding: 2rem; border-radius: 1rem;
+      background: rgba(30, 41, 59, 0.6);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    }
+    h1 { font-size: 1.75rem; margin: 0 0 0.5rem; font-weight: 600; }
+    p { margin: 0; color: #94a3b8; line-height: 1.6; }
+    #clock { margin-top: 1.25rem; font-variant-numeric: tabular-nums; color: #38bdf8; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>در حال اجرا روی پورت ۸۰۱۳</h1>
+    <p>هر بازدید در لاگ سرور ثبت می‌شود.</p>
+    <p id="clock"></p>
+  </main>
+  <script>
+    function tick() {
+      document.getElementById("clock").textContent =
+        new Date().toLocaleString("fa-IR", { timeZone: "Asia/Tehran" });
+    }
+    tick();
+    setInterval(tick, 1000);
+  </script>
+</body>
+</html>

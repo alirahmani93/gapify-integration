@@ -1,0 +1,21 @@
+<head></head>
+<body>
+<div>
+<div><h>GAPIFY TEST</h></div>
+<script>
+  (function(d,t) {
+    var BASE_URL="https://app.gapify.ai";
+    var g=d.createElement(t),s=d.getElementsByTagName(t)[0];
+    g.src=BASE_URL+"/packs/js/sdk.js";
+    g.async = true;
+    s.parentNode.insertBefore(g,s);
+    g.onload=function(){
+      window.gapifySDK.run({
+        websiteToken: 'jJawF7aYCsXhEf12xuZa7twn',
+        baseUrl: BASE_URL
+      })
+    }
+  })(document,"script");
+</script>
+</div>
+</body>
